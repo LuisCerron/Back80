@@ -8,7 +8,7 @@ const cors = require('cors');
 
 // 2. CONFIGURACIÓN INICIAL DE EXPRESS
 const app = express();
-const port = 3000;
+const port = process.env.PORT || 3000;
 
 // 3. CONFIGURACIÓN DE LA BASE DE DATOS
 const db = mysql.createConnection({
